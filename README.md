@@ -50,4 +50,4 @@ A multi-agent vision-language framework that writes chest X-ray reports grounded
 
 **Tools:** Python · PyTorch · Hugging Face Transformers · QLoRA/PEFT · FAISS, Chroma, Qdrant · FastAPI · Docker · TypeScript/React
 
-**Find me:** [LinkedIn](https://www.linkedin.com/in/maha-baig-95649b148)
+**Find me:** [Google Scholar](https://scholar.google.com/citations?user=474GkjYAAAAJ) · [LinkedIn](https://www.linkedin.com/in/maha-baig-95649b148)
