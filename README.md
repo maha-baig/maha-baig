@@ -15,9 +15,9 @@ I care most about keeping AI-assisted science trustworthy as more of it is autom
 
 #### Publication
 
-**XMedFusion: A Knowledge-Guided Multimodal Perception and Reasoning Framework for Autonomous Medical Systems**
-H. Riaz, A. Haroon, **M. Baig**, M. D. Rizwan, M. N. Bajwa, M. M. Fraz.
-*2026 International Conference on Robotics and Automation in Industry (ICRAI), IEEE.*
+**XMedFusion: A Knowledge-Guided Multimodal Perception and Reasoning Framework for Autonomous Medical Systems**<br>
+H. Riaz, A. Haroon, **M. Baig**, M. D. Rizwan, M. N. Bajwa, M. M. Fraz.<br>
+*2026 International Conference on Robotics and Automation in Industry (ICRAI), IEEE.*<br>
 [DOI](https://doi.org/10.1109/ICRAI70912.2026.11551956) · [arXiv:2606.14766](https://arxiv.org/abs/2606.14766)
 
 A multi-agent vision-language framework that writes chest X-ray reports grounded in image evidence, not fluent guesses.
